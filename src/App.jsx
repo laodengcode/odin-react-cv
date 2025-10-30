@@ -33,11 +33,10 @@ function App() {
   };
 
   const handleEdit = () => setIsSubmitted(false);
-
+  const title =isSubmitted ? generalInfo.name + "'s CV" : "🧾 CV Generator" 
   return (
     <div className="App">
-      <h1>🧾 CV Generator</h1>
-
+      <h1>{title}</h1>
       <GeneralInfo
         data={generalInfo}
         onChange={setGeneralInfo}
