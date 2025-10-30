@@ -1,0 +1,12 @@
+.section {
+  margin-top: 1.5rem;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.4rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
